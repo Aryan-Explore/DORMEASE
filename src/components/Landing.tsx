@@ -198,7 +198,8 @@ export default function Landing() {
   return (
     <div className="min-h-screen bg-ivory text-ink">
       {/* Nav */}
-      <header className="mx-auto flex max-w-[1240px] items-center justify-between px-5 py-5 sm:px-8">
+      <header className="sticky top-0 z-40 border-b border-line/70 bg-ivory/92 backdrop-blur">
+        <div className="mx-auto flex max-w-[1240px] items-center justify-between px-5 py-4 sm:px-8">
         <a href="#top" aria-label="DormEase home"><Logo /></a>
         <nav className="hidden items-center gap-8 text-[15px] font-medium text-muted md:flex" aria-label="Primary">
           <a href="#modules" className="transition-colors hover:text-ink">Modules</a>
@@ -208,6 +209,7 @@ export default function Landing() {
           <a href="#faq" className="transition-colors hover:text-ink">FAQ</a>
         </nav>
         <a href="#inside" className="btn-dark btn-sm">See DormEase</a>
+        </div>
       </header>
 
       {/* Hero */}
@@ -225,13 +227,13 @@ export default function Landing() {
               <a href="#inside" className="btn-primary">Look inside <ArrowDown size={17} /></a>
               <a href="#modules" className="btn-ghost">Explore the modules</a>
             </div>
-            <ul className="rise rise-3 mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[14px] font-medium text-ink-soft">
+            <ul className="rise rise-3 mt-8 grid max-w-[520px] gap-2 text-[14px] font-medium text-ink-soft sm:grid-cols-2">
               {['No queues at the warden’s door', 'Every request tracked', 'Made for students and wardens'].map((t) => (
                 <li key={t} className="flex items-center gap-1.5"><Check size={15} className="text-clay" strokeWidth={3} /> {t}</li>
               ))}
             </ul>
           </div>
-          <div className="rise rise-2"><HeroPanel /></div>
+          <div className="rise rise-2 self-center"><HeroPanel /></div>
         </div>
       </section>
 
@@ -381,7 +383,7 @@ export default function Landing() {
           ))}
         </div>
         <div className="mx-auto flex max-w-[1240px] flex-wrap justify-between gap-3 border-t border-line px-5 py-6 text-[13px] text-muted sm:px-8">
-          <p>© {new Date().getFullYear()} DormEase</p>
+          <p>{'© '}{new Date().getFullYear()}{' DormEase'}</p>
           <p>Built for collegiate comfort.</p>
         </div>
       </footer>
