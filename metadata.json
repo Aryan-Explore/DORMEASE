@@ -1,6 +1,0 @@
-{
-  "name": "DormEase",
-  "description": "A comprehensive hostel management platform for Indian colleges, facilitating room allocation, meal feedback, maintenance requests, laundry tracking, attendance, and announcements.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
